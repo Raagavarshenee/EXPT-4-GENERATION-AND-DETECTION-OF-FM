@@ -50,9 +50,16 @@ analysis.
  If any Error, correct it in code and execute again 
 
 # TABULATION 
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-29 at 7 06 38 PM" src="https://github.com/user-attachments/assets/bb897ad9-d63f-4f99-90d9-eaea1993024e" />
+
 
 # CALCULATION 
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-29 at 7 06 38 PM (1)" src="https://github.com/user-attachments/assets/2cc9ed75-0496-415b-b47d-bb4b9f7422e7" />
+
 
 # MODEL GRAPH 
+<img width="1551" height="1080" alt="WhatsApp Image 2026-12-29 at 7 06 39 PM" src="https://github.com/user-attachments/assets/61ef34bc-c3f4-415e-b63b-427a5d5f5213" />
+
 
 # RESULT
+ Hence,frequency modulation signal is generated and bandwidth is analyzed.
