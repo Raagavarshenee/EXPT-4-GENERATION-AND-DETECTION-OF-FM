@@ -40,7 +40,42 @@ variations.
 the original modulating signal. 
 5. Visualization: 
  Plots the modulating signal, carrier signal, FM modulated signal, and demodulated signal for 
-analysis. 
+analysis.
+
+ CODE:
+ clc;
+clear;
+close;
+am = 8;
+fm = 400;
+ac = 18;
+fc = 4000;
+B = 3;
+fs = 40000;    
+t = 0:1/fs:2/fm;
+em = am * sin(2 * %pi * fm * t);
+ec = ac * sin(2 * %pi * fc * t);
+efm = ac * cos((2 * %pi * fc * t) + B * sin(2 * %pi * fm * t));
+figure(1);
+subplot(3,1,1);
+plot(t, em);
+xgrid();
+title("Message Signal");
+xlabel("Time (s)");
+ylabel("Amplitude");
+subplot(3,1,2);
+plot(t, ec);
+xgrid();
+title("Carrier Signal");
+xlabel("Time (s)");
+ylabel("Amplitude");
+subplot(3,1,3);
+plot(t, efm);
+xgrid();
+title("Frequency Modulated (FM) Signal");
+xlabel("Time (s)");
+ylabel("Amplitude");
+
 # PROCEDURE 
  Refer Algorithms and write code for the experiment. 
  Open SCILAB in System 
