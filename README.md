@@ -94,6 +94,9 @@ ylabel("Amplitude");
 
 # MODEL GRAPH 
 <img width="1551" height="1080" alt="WhatsApp Image 2026-12-29 at 7 06 39 PM" src="https://github.com/user-attachments/assets/61ef34bc-c3f4-415e-b63b-427a5d5f5213" />
+ MARK SPLIT-UP:
+ <img width="1599" height="725" alt="WhatsApp Image 2026-12-30 at 2 29 53 PM" src="https://github.com/user-attachments/assets/22beb41c-9a83-49cb-a55d-d94de8d41614" />
+
 
 
 # RESULT
